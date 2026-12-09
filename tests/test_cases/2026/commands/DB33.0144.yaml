@@ -10,5 +10,5 @@ test_cases:
     EQ_RAT: 1
   response: 18DAF1100441448000
 - expected_values:
-    EQ_RAT: 1.03134
-  response: 18DAF1100441448403
+    EQ_RAT: 1.14087
+  response: 18DAF1100441449208

@@ -1,8 +1,8 @@
 command_id: DA18.18.2204FE|f=2024-
 test_cases:
 - expected_values:
-    CHARGER_ATF_T_DA18: 31
-  response: 18DAF118066204FE474851
+    CHARGER_ATF_T_DA18: 23
+  response: 18DAF118066204FE3F4048
 - expected_values:
     CHARGER_ATF_T_DA18: 89
   response: 18DAF118066204FE81838D
